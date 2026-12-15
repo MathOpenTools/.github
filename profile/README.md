@@ -5,8 +5,9 @@
 </p>
 
 <p align="center">
-  <b>Open-source software for computational mathematics, exact arithmetic
-  and number theory.</b>
+  <b>Open mathematics. Powerful computation.</b><br>
+  Open-source software for computational mathematics, exact arithmetic
+  and number theory.
 </p>
 
 MathOpenTools brings [PARI/GP](https://pari.math.u-bordeaux.fr/) and the
