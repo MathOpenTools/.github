@@ -8,4 +8,10 @@ Format [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - Code of conduct (Contributor Covenant 2.1), security policy, issue and
   pull request templates and the organization profile, shared by every
-  repository of oeistools.
+  repository of MathOpenTools.
+
+### Changed
+
+- The GitHub organization is now MathOpenTools (was oeistools): links, install
+  commands and the documentation site (`mathopentools.github.io`) use the new
+  name. Old GitHub links redirect; old documentation links do not.

@@ -1,6 +1,6 @@
 # Security policy
 
-This policy covers every repository of oeistools that has no
+This policy covers every repository of MathOpenTools that has no
 `SECURITY.md` of its own.
 
 ## Supported versions
