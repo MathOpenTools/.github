@@ -31,6 +31,7 @@ Data, b-files and code for the On-Line Encyclopedia of Integer Sequences.
 | --- | --- | --- | --- |
 | [oeis-tools](https://github.com/MathOpenTools/oeis-tools) | OEIS from Python: metadata, b-files, plots, citations | `pip install oeis-tools` | [site](https://mathopentools.github.io/oeis-tools/) |
 | [oeis-tools-R](https://github.com/MathOpenTools/oeis-tools-R) | OEIS from R | `install.packages("oeis.tools")` | [CRAN](https://cran.r-project.org/package=oeis.tools) |
+| [OEIS.R](https://github.com/MathOpenTools/OEIS.R) | OEIS pages from R: sequences, references, plots | `devtools::install_github("MathOpenTools/OEIS.R")` | [site](https://mathopentools.github.io/OEIS.R/) |
 | [oeis-code](https://github.com/MathOpenTools/oeis-code) | OEIS sequences coded in Python | `pip install oeis-code` | [site](https://mathopentools.github.io/oeis-code/) |
 | [OEIS-Mathematica](https://github.com/MathOpenTools/OEIS-Mathematica) | OEIS data in Mathematica | paclet | [site](https://mathopentools.github.io/OEIS-Mathematica/) |
 
