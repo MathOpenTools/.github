@@ -6,6 +6,7 @@ Format [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- A contributing guide shared by every repository without its own.
 - The tagline «Open mathematics. Powerful computation.» in the profile.
 - Code of conduct (Contributor Covenant 2.1), security policy, issue and
   pull request templates and the organization profile, shared by every
@@ -20,6 +21,6 @@ Format [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The organization profile groups the projects in three families
   (mathematical computing, OEIS, integrations), with install commands,
   documentation links and the development principles.
-- The GitHub organization is now MathOpenTools (was oeistools): links, install
+- The GitHub organization is now MathOpenTools: links, install
   commands and the documentation site (`mathopentools.github.io`) use the new
   name. Old GitHub links redirect; old documentation links do not.

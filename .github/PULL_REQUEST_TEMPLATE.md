@@ -8,7 +8,7 @@
 
 ## Checklist
 
-- [ ] `make check` passes
+- [ ] The repository's checks pass (`make check`, if it has a `Makefile`)
 - [ ] Tests for the change
 - [ ] A line in `NEWS.md` or `CHANGELOG.md`
 - [ ] Commit messages follow Conventional Commits
